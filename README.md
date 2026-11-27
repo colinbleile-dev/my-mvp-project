@@ -1,21 +1,17 @@
-# Skill Swap (MVP)
+# Skill Swap — Peer-to-Peer Campus Skill Exchange API
 
-A peer-to-peer student skill-sharing platform verified via `.edu` institutional emails.
+A Node.js and Express REST API connecting verified college students (`.edu` institutional verification) to exchange tutoring and skills using either **cash hourly rates** or **hour-for-hour skill swaps**.
 
-## Live Deployment
-- **Deployed App:** https://my-mvp-project.onrender.com
+## Live Deployment & Links
+- **Live API:** https://my-mvp-project.onrender.com/
+- **GitHub Repository:** https://github.com/colinbleile-dev/my-mvp-project
+- **Jira Board:** https://colinbleile.atlassian.net/jira/software/projects/SSCB/boards/3/backlog
 
-## Architecture & Design Patterns
-- **MVC Pattern:** Separated into `src/models` (data layer), `src/controllers` (business logic & validation), and `src/routes` (API endpoints).
+---
 
-## Setup & Local Usage
-1. Clone the repository: `git clone https://github.com/colinbleile-dev/my-mvp-project.git`
-2. Install dependencies: `npm install`
-3. Start the server: `npm start`
+## Setup & Local Installation
 
-## Testing
-- Run unit tests with Jest and Supertest: `npm test`
-- Covers valid `.edu` registration and error handling for non-`.edu` emails.
-
-## Known Limitations & Future Enhancements
-- Currently uses in-memory storage; Sprint 2 will integrate persistent database storage, user skill listings, and session booking.
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/colinbleile-dev/my-mvp-project.git](https://github.com/colinbleile-dev/my-mvp-project.git)
+   cd my-mvp-project
