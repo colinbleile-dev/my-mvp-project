@@ -1,10 +1,29 @@
-const users = [];
+const userRepository = require('../repositories/userRepository');
+
 class UserModel {
-  static findByEmail(email) { return users.find(u => u.email === email); }
+  static findByEmail(email) {
+    return userRepository.findByEmail(email);
+  }
+
+  static findById(id) {
+    return userRepository.findById(id);
+  }
+
+  static searchBySkill(keyword) {
+    return userRepository.searchBySkill(keyword);
+  }
+
   static create(userData) {
-    const newUser = { id: users.length + 1, ...userData, verified: userData.email.endsWith('.edu'), createdAt: new Date() };
-    users.push(newUser);
-    return newUser;
+    return userRepository.create(userData);
+  }
+
+  static updateProfile(id, profileData) {
+    return userRepository.update(id, profileData);
+  }
+
+  static clear() {
+    return userRepository.clear();
   }
 }
+
 module.exports = UserModel;
